@@ -965,7 +965,7 @@ a { color: inherit; }
         <p class="soft">사단법인이 세워지면 달라지는 일곱 가지를 정리했습니다.</p>
       </div>
 
-      <p class="benefit-hint reveal" id="benefitHint">마음에 닿는 항목을 눌러 표시해 보세요 · <b><span id="benefitCount">0</span> / 7</b></p>
+      <p class="benefit-hint reveal" id="benefitHint">마음에 닿는 항목이 있다면 가볍게 눌러 보세요</p>
 
       <div class="benefits" role="group" aria-label="사단법인 설립의 7가지 장점">
 
@@ -1240,13 +1240,13 @@ a { color: inherit; }
   var acctResetTimer = null;
 
   /* ── 토스트 ── */
-  function showToast(message, warn) {
+  function showToast(message, warn, duration) {
     if (!toastEl) return;
     toastEl.textContent = message;
     toastEl.classList.toggle('warn', !!warn);
     toastEl.classList.add('show');
     if (toastTimer) clearTimeout(toastTimer);
-    toastTimer = setTimeout(function () { toastEl.classList.remove('show'); }, 2600);
+    toastTimer = setTimeout(function () { toastEl.classList.remove('show'); }, duration || 2600);
   }
 
   /* ── 복사: 보이지 않는 textarea + execCommand('copy') ──
@@ -1373,9 +1373,10 @@ a { color: inherit; }
     });
   }
 
-  /* ── 7가지 장점: 눌러서 표시(항목별 localStorage 저장) ── */
+  /* ── 7가지 장점: 가볍게 눌러 공감 표시(항목별 localStorage 저장) ──
+     3개째에 이르면 한 번, 부드럽게 후원을 권하는 토스트를 보여 준다. */
   var benefits = Array.prototype.slice.call(document.querySelectorAll('.benefit'));
-  var countEl = document.getElementById('benefitCount');
+  var BENEFIT_INVITE_AT = 3;
 
   function storageKey(n) { return 'lungcapa-benefit-' + n; }
 
@@ -1387,10 +1388,8 @@ a { color: inherit; }
     try { localStorage.setItem(storageKey(card.getAttribute('data-n')), on ? '1' : '0'); }
     catch (e) { /* 저장이 막힌 곳(보기 전용 링크 등)에서는 표시만 */ }
   }
-  function updateCount() {
-    if (!countEl) return;
-    var n = benefits.filter(function (c) { return c.classList.contains('picked'); }).length;
-    countEl.textContent = String(n);
+  function pickedCount() {
+    return benefits.filter(function (c) { return c.classList.contains('picked'); }).length;
   }
 
   benefits.forEach(function (card) {
@@ -1399,17 +1398,16 @@ a { color: inherit; }
       card.setAttribute('aria-pressed', 'true');
     }
     card.addEventListener('click', function () {
+      var before = pickedCount();
       var on = !card.classList.contains('picked');
       card.classList.toggle('picked', on);
       card.setAttribute('aria-pressed', on ? 'true' : 'false');
       writePicked(card, on);
-      updateCount();
-      if (on && benefits.every(function (c) { return c.classList.contains('picked'); })) {
-        showToast('일곱 가지를 모두 살펴보셨어요. 이제 후원으로 함께해 주세요!');
+      if (on && before < BENEFIT_INVITE_AT && pickedCount() >= BENEFIT_INVITE_AT) {
+        showToast('공감해 주셔서 고맙습니다. 마음이 닿으셨다면 아래 후원으로 함께해 주셔도 좋아요.', false, 3600);
       }
     });
   });
-  updateCount();
 
   /* ── 함께해 주신 분들 · 후원자 명단 ──
      localStorage의 개별 키(lungcapa-donor-001, 002 …)에 JSON으로 저장된
