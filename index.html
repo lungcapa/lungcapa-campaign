@@ -1,0 +1,1563 @@
+<!doctype html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#FFFFFF">
+<meta name="description" content="흰 사슴 '사숨이'가 들려주는 한국폐암환우협회 사단법인 설립 &amp; 새해 후원 이야기. 사단법인은 꼭 만들어야 합니다!">
+<title>한국폐암환우협회 후원 캠페인</title>
+
+<!-- 카카오톡 · SNS 미리보기 (OpenGraph / Twitter Card) -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="한국폐암환우협회">
+<meta property="og:title" content="한국폐암환우협회 · 한 숨씩, 함께 쉬어요">
+<meta property="og:description" content="흰 사슴 '사숨이'가 들려주는 사단법인 설립 &amp; 새해 후원 이야기. 사단법인은 꼭 만들어야 합니다!">
+<meta property="og:url" content="https://southtorumi-cmd.github.io/lungcapa-campaign/">
+<meta property="og:image" content="https://southtorumi-cmd.github.io/lungcapa-campaign/og-cover.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="한국폐암환우협회 · 한 숨씩, 함께 쉬어요">
+<meta name="twitter:description" content="흰 사슴 '사숨이'가 들려주는 사단법인 설립 &amp; 새해 후원 이야기. 사단법인은 꼭 만들어야 합니다!">
+<meta name="twitter:image" content="https://southtorumi-cmd.github.io/lungcapa-campaign/og-cover.jpg">
+
+<!-- 웹폰트 (온라인 배포판 전용: Pretendard · Hahmlet · Jua / 실패하면 시스템 글꼴로 대체) -->
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@400;500;600;700;800;900&amp;family=Jua&amp;display=swap">
+
+<script>document.documentElement.classList.add('js');</script>
+<style>
+/* ── 이 페이지가 무엇인가 ─────────────────────────────────────────────
+   폐암 환우회 후원 캠페인을 위한 세로 스크롤 그림책 웹툰.
+   세 가지 다른 결: ① 순백 종이 위에 한 장씩 이어 붙인 수채화 그림책
+                   ② 햇살 드는 숲속 오솔길에 세운 나무 안내판
+                   ③ 민트색 진료실에 놓인 안내 브로슈어
+   고른 결: ① 순백 종이 위에 이어 붙인 햇살 숲 수채화 그림책.
+   바탕은 순백(#FFFFFF), 장면은 연한 숲 초록과 햇살 금빛, 모든 것이 휴대폰 폭의
+   한 줄 세로 페이지 위에 얹히고, 그림 아래로 사숨이의 말풍선이 겹쳐 내려온다.
+   ─────────────────────────────────────────────────────────────────── */
+:root {
+  --white: #FFFFFF;
+  --paper: #FAFDFB;
+  --mint-50: #F3F9F4;
+  --mint-100: #EBF5EE;
+  --mint-200: #CBE3D1;
+  --green: #528B68;
+  --forest: #2E5A40;
+  --forest-deep: #1F4530;
+  --ink: #1E3326;
+  --ink-soft: #445C4C;
+  --sun: #FFF8E6;
+  --gold: #F4D58D;
+  --gold-deep: #8A6217;
+  --line: #DCEBE0;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body {
+  background: var(--white);
+  color: var(--ink);
+  font-family: Pretendard, "Apple SD Gothic Neo", "Noto Sans KR", system-ui, -apple-system, sans-serif;
+  font-size: 17px;
+  line-height: 1.7;
+  letter-spacing: -0.01em;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+  -webkit-tap-highlight-color: transparent;
+  -webkit-font-smoothing: antialiased;
+}
+img { max-width: 100%; }
+button { font: inherit; color: inherit; }
+a { color: inherit; }
+
+/* 휴대폰에서는 화면 가득, 넓은 화면에서는 한 줄 그림책 열로 */
+.page {
+  width: 100%;
+  max-width: 480px;
+  margin: 0 auto;
+  background: var(--white);
+  position: relative;
+  padding-bottom: calc(30px + env(safe-area-inset-bottom));
+}
+@media (min-width: 600px) {
+  body {
+    background:
+      radial-gradient(120% 60% at 50% 0%, #FFF8E6 0%, rgba(255, 248, 230, 0) 58%),
+      linear-gradient(180deg, #EEF5F0 0%, #F7FBF8 100%);
+    background-attachment: fixed;
+  }
+  .page {
+    box-shadow: 0 0 0 1px rgba(46, 90, 64, .07), 0 30px 70px rgba(46, 90, 64, .12);
+    min-height: 100vh;
+  }
+}
+
+/* 읽기 진행 막대 */
+.progress {
+  position: fixed;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(100%, 480px);
+  height: 4px;
+  z-index: 40;
+  pointer-events: none;
+}
+.progress span {
+  display: block;
+  width: 100%;
+  height: 100%;
+  transform-origin: 0 50%;
+  transform: scaleX(0);
+  background: linear-gradient(90deg, #3E7A58 0%, #7FBE99 55%, #F4D58D 100%);
+  border-radius: 0 4px 4px 0;
+}
+
+/* ── 표지 ── */
+.hero { position: relative; text-align: center; }
+.hero-img {
+  display: block;
+  width: 100%;
+  height: auto;
+  -webkit-mask-image: linear-gradient(to bottom, #000 70%, rgba(0,0,0,0) 100%);
+          mask-image: linear-gradient(to bottom, #000 70%, rgba(0,0,0,0) 100%);
+}
+.hero-copy {
+  position: relative;
+  margin-top: -30px;
+  padding: 0 24px 6px;
+}
+.hero-kicker {
+  display: inline-block;
+  margin: 0;
+  padding: 6px 15px;
+  font-size: 13.5px;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  color: var(--forest);
+  background: var(--mint-100);
+  border: 1px solid var(--mint-200);
+  border-radius: 999px;
+}
+.hero h1 {
+  margin: 16px 0 12px;
+  font-family: Hahmlet, "Nanum Myeongjo", serif;
+  font-weight: 800;
+  font-size: clamp(31px, 9vw, 40px);
+  line-height: 1.28;
+  letter-spacing: -0.025em;
+  color: var(--ink);
+}
+.hero h1 em { font-style: normal; color: var(--forest); }
+.hero-sub {
+  margin: 0 auto;
+  max-width: 320px;
+  font-size: 16px;
+  line-height: 1.72;
+  font-weight: 500;
+  color: var(--ink-soft);
+}
+.scroll-hint {
+  margin: 26px 0 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--forest);
+}
+.scroll-hint svg { width: 22px; height: 22px; animation: bob 1.8s ease-in-out infinite; }
+@keyframes bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(5px); } }
+
+/* ── 장(章) 공통 ── */
+.chapter { position: relative; padding-top: 22px; }
+.panel {
+  margin: 0 16px;
+  border-radius: 24px;
+  overflow: hidden;
+  background: var(--mint-100);
+  box-shadow: 0 2px 0 rgba(46, 90, 64, .05), 0 18px 34px -16px rgba(46, 90, 64, .38);
+  border: 1px solid rgba(46, 90, 64, .08);
+}
+.panel img { display: block; width: 100%; height: auto; }
+
+.bubble-wrap { position: relative; z-index: 2; margin: -34px 16px 0; display: flex; }
+.bubble {
+  position: relative;
+  max-width: 90%;
+  margin-left: 8px;
+  padding: 12px 18px 13px 18px;
+  background: var(--white);
+  border: 2px solid var(--mint-200);
+  border-radius: 22px;
+  box-shadow: 0 10px 22px -10px rgba(46, 90, 64, .32);
+}
+.bubble::before {
+  content: "";
+  position: absolute;
+  top: -11px;
+  left: 30px;
+  width: 18px;
+  height: 18px;
+  background: var(--white);
+  border-left: 2px solid var(--mint-200);
+  border-top: 2px solid var(--mint-200);
+  border-top-left-radius: 5px;
+  transform: rotate(45deg) skew(6deg, 6deg);
+}
+.bubble .who {
+  display: block;
+  margin-bottom: 1px;
+  font-family: Jua, Pretendard, sans-serif;
+  font-size: 14px;
+  color: var(--forest);
+  letter-spacing: 0.01em;
+}
+.bubble p {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.6;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.chapter-head { padding: 26px 24px 4px; }
+.chap-no {
+  display: inline-flex;
+  align-items: center;
+  margin: 0 0 10px;
+  padding: 3px 13px;
+  font-family: Jua, Pretendard, sans-serif;
+  font-size: 14px;
+  color: var(--forest);
+  background: var(--mint-100);
+  border: 1px solid var(--mint-200);
+  border-radius: 999px;
+}
+.chapter-head h2 {
+  margin: 0;
+  font-family: Hahmlet, "Nanum Myeongjo", serif;
+  font-weight: 800;
+  font-size: 25px;
+  line-height: 1.42;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
+
+.narr { padding: 6px 24px 0; }
+.narr p {
+  margin: 0 0 13px;
+  font-size: 17px;
+  line-height: 1.92;
+  color: var(--ink);
+  letter-spacing: -0.005em;
+}
+.narr p:last-child { margin-bottom: 0; }
+.narr .hl {
+  font-weight: 800;
+  color: var(--forest-deep);
+  background: linear-gradient(to bottom, transparent 64%, #DCEEE2 64%);
+  padding: 0 1px;
+}
+.narr .soft { color: var(--ink-soft); }
+
+/* 장 사이 잎가지 구분선 */
+.divider {
+  display: flex;
+  justify-content: center;
+  padding: 30px 0 4px;
+}
+.divider svg { width: 170px; height: 30px; }
+
+/* ── 4장 · 일곱 가지 장점 ── */
+.benefit-hint {
+  margin: 16px 24px 2px;
+  padding: 9px 14px;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.5;
+  color: var(--forest);
+  background: var(--mint-50);
+  border: 1px dashed var(--mint-200);
+  border-radius: 14px;
+  text-align: center;
+}
+.benefit-hint b { font-weight: 800; font-variant-numeric: tabular-nums; }
+.benefits {
+  padding: 14px 16px 6px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.benefit {
+  position: relative;
+  display: block;
+  width: 100%;
+  margin: 0;
+  padding: 15px 15px 14px;
+  text-align: left;
+  background: var(--white);
+  border: 1.5px solid var(--mint-200);
+  border-radius: 20px;
+  box-shadow: 0 8px 18px -12px rgba(46, 90, 64, .32);
+  cursor: pointer;
+  transition: transform .16s ease, border-color .18s ease, box-shadow .18s ease, background-color .18s ease;
+}
+.benefit:active { transform: scale(.985); }
+.benefit.picked {
+  background: linear-gradient(180deg, #F1FAF4 0%, #FFFFFF 78%);
+  border-color: var(--green);
+  box-shadow: 0 0 0 3px rgba(82, 139, 104, .16), 0 14px 24px -14px rgba(46, 90, 64, .4);
+}
+.benefit-top { display: flex; align-items: center; gap: 10px; margin-bottom: 11px; }
+.benefit-num {
+  flex: none;
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--mint-100);
+  color: var(--forest);
+  font-family: Hahmlet, serif;
+  font-weight: 800;
+  font-size: 16px;
+  line-height: 1;
+  transition: background-color .18s ease, color .18s ease;
+}
+.benefit.picked .benefit-num { background: var(--forest); color: #FFFFFF; }
+.benefit-name {
+  font-family: Hahmlet, "Nanum Myeongjo", serif;
+  font-weight: 800;
+  font-size: 19px;
+  line-height: 1.32;
+  letter-spacing: -0.015em;
+  color: var(--ink);
+}
+.benefit-mark {
+  margin-left: auto;
+  flex: none;
+  width: 27px;
+  height: 27px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  border: 1.5px solid var(--mint-200);
+  background: var(--white);
+  color: #FFFFFF;
+  transition: background-color .18s ease, border-color .18s ease;
+}
+.benefit-mark svg { width: 15px; height: 15px; opacity: 0; transform: scale(.4); transition: opacity .18s ease, transform .18s cubic-bezier(.2, 1.4, .4, 1); }
+.benefit.picked .benefit-mark { background: var(--green); border-color: var(--green); }
+.benefit.picked .benefit-mark svg { opacity: 1; transform: scale(1); }
+.benefit-row {
+  display: grid;
+  grid-template-columns: 78px minmax(0, 1fr);
+  column-gap: 10px;
+  align-items: start;
+}
+.benefit-row + .benefit-row { margin-top: 9px; padding-top: 10px; border-top: 1px dashed var(--line); }
+.benefit-label {
+  display: block;
+  padding: 2px 0;
+  font-size: 12.5px;
+  font-weight: 800;
+  line-height: 1.6;
+  text-align: center;
+  letter-spacing: -0.02em;
+  color: var(--forest);
+  background: var(--mint-100);
+  border-radius: 8px;
+  white-space: nowrap;
+}
+.benefit-row.effect .benefit-label { background: var(--sun); color: var(--gold-deep); }
+.benefit-val {
+  display: block;
+  font-size: 15.5px;
+  line-height: 1.62;
+  font-weight: 500;
+  color: var(--ink);
+  letter-spacing: -0.005em;
+}
+
+/* 사단법인은 꼭 만들어야 합니다 — 햇살 비추는 숲 초록 강조 카드 */
+.callout {
+  position: relative;
+  margin: 26px 16px 6px;
+  padding: 32px 22px 30px;
+  border-radius: 28px;
+  overflow: hidden;
+  text-align: center;
+  color: #FFFFFF;
+  background:
+    radial-gradient(90% 70% at 88% 0%, rgba(255, 233, 168, .38) 0%, rgba(255, 233, 168, 0) 62%),
+    linear-gradient(158deg, #3F7C5A 0%, #2E5A40 52%, #234A33 100%);
+  box-shadow: 0 22px 38px -18px rgba(31, 69, 48, .7), inset 0 1px 0 rgba(255, 255, 255, .18);
+}
+.callout-sun {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  width: 124px;
+  height: 124px;
+  pointer-events: none;
+}
+.callout-kicker {
+  position: relative;
+  margin: 0 0 10px;
+  font-family: Jua, Pretendard, sans-serif;
+  font-size: 15.5px;
+  letter-spacing: 0.01em;
+  color: var(--gold);
+}
+.callout h3 {
+  position: relative;
+  margin: 0 0 14px;
+  font-family: Hahmlet, "Nanum Myeongjo", serif;
+  font-weight: 800;
+  font-size: 27px;
+  line-height: 1.4;
+  letter-spacing: -0.025em;
+  color: #FFFFFF;
+  text-wrap: balance;
+}
+.callout h3 .underline { box-shadow: inset 0 -0.34em 0 rgba(244, 213, 141, .38); padding: 0 2px; }
+.callout p {
+  position: relative;
+  margin: 0 auto;
+  max-width: 30ch;
+  font-size: 16.5px;
+  line-height: 1.78;
+  font-weight: 500;
+  color: #F1FAF4;
+}
+.callout p b { color: #FFE9A8; font-weight: 800; }
+
+/* ── 5장 · 새해 후원 요청 ── */
+.pledge {
+  margin: 20px 24px 0;
+  padding: 17px 18px;
+  border-radius: 20px;
+  background: linear-gradient(180deg, var(--sun) 0%, #FFFDF6 100%);
+  border: 1.5px solid var(--gold);
+  text-align: center;
+}
+.pledge p {
+  margin: 0;
+  font-family: Hahmlet, "Nanum Myeongjo", serif;
+  font-weight: 800;
+  font-size: 19px;
+  line-height: 1.58;
+  letter-spacing: -0.02em;
+  color: var(--forest-deep);
+}
+
+/* ── 후원 안내 ── */
+.cta-wrap { padding: 34px 16px 0; }
+.cta {
+  position: relative;
+  padding: 32px 20px 26px;
+  border-radius: 30px;
+  background: linear-gradient(180deg, var(--mint-100) 0%, #F8FCF9 48%, var(--white) 100%);
+  border: 1.5px solid var(--mint-200);
+  box-shadow: 0 20px 40px -24px rgba(46, 90, 64, .45);
+}
+.cta-kicker {
+  margin: 0 0 8px;
+  text-align: center;
+  font-family: Jua, Pretendard, sans-serif;
+  font-size: 15px;
+  color: var(--forest);
+}
+.cta h2 {
+  margin: 0 0 12px;
+  text-align: center;
+  font-family: Hahmlet, "Nanum Myeongjo", serif;
+  font-weight: 800;
+  font-size: 26px;
+  line-height: 1.4;
+  letter-spacing: -0.025em;
+  color: var(--ink);
+}
+.cta-lead {
+  margin: 0 auto 20px;
+  max-width: 30ch;
+  text-align: center;
+  font-size: 16px;
+  line-height: 1.72;
+  font-weight: 700;
+  color: var(--forest);
+}
+
+/* 계좌 상자 */
+.account {
+  display: block;
+  width: 100%;
+  margin: 0 0 14px;
+  padding: 20px 14px 16px;
+  text-align: center;
+  background: var(--white);
+  border: 2px solid var(--gold);
+  border-radius: 24px;
+  cursor: pointer;
+  -webkit-touch-callout: default;
+  transition: transform .14s ease, box-shadow .18s ease, background-color .18s ease;
+  box-shadow: 0 12px 24px -16px rgba(138, 98, 23, .55);
+  outline: none;
+}
+.account:active { transform: scale(.985); background: var(--sun); }
+.account:focus-visible { box-shadow: 0 0 0 3px rgba(82, 139, 104, .45); }
+.account.copied { border-color: var(--green); background: #F3FAF5; }
+.acct-label {
+  display: inline-block;
+  margin-bottom: 8px;
+  padding: 2px 12px;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--gold-deep);
+  background: var(--sun);
+  border-radius: 999px;
+}
+.acct-bank {
+  display: block;
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--ink-soft);
+  letter-spacing: 0.01em;
+}
+.acct-num {
+  display: block;
+  margin: 2px 0 6px;
+  font-size: clamp(21px, 6.8vw, 29px);
+  font-weight: 800;
+  line-height: 1.3;
+  letter-spacing: 0.015em;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  color: var(--ink);
+  /* 복사 버튼이 막힌 화면에서도 길게 눌러 선택·복사할 수 있게 선택 가능하게 둔다 */
+  user-select: text;
+  -webkit-user-select: text;
+}
+.acct-holder {
+  display: block;
+  font-size: 15.5px;
+  font-weight: 600;
+  color: var(--ink-soft);
+}
+.acct-tap {
+  display: block;
+  margin-top: 9px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--forest);
+}
+
+/* 버튼 */
+.btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 56px;
+  margin: 0 0 10px;
+  padding: 13px 18px;
+  border-radius: 20px;
+  text-decoration: none;
+  text-align: center;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  transition: transform .14s ease, box-shadow .18s ease, background-color .18s ease;
+  border: none;
+}
+.btn:active { transform: scale(.98); }
+.btn:focus-visible { outline: 3px solid #528B68; outline-offset: 2px; }
+.btn-primary {
+  color: #FFFFFF;
+  background: linear-gradient(180deg, #3C7353 0%, #2E5A40 100%);
+  box-shadow: 0 16px 26px -14px rgba(31, 69, 48, .8), inset 0 1px 0 rgba(255, 255, 255, .18);
+}
+.btn-primary.copied {
+  background: linear-gradient(180deg, #5B9977 0%, #3E7A58 100%);
+}
+.btn-row { display: inline-flex; align-items: center; gap: 8px; }
+.btn-row svg { width: 21px; height: 21px; flex: none; }
+.btn-primary .ico-check { display: none; }
+.btn-primary.copied .ico-copy { display: none; }
+.btn-primary.copied .ico-check { display: block; }
+.btn-label { font-size: 18px; font-weight: 800; letter-spacing: -0.01em; }
+.btn-sub { margin-top: 1px; font-size: 13.5px; font-weight: 600; opacity: .92; font-variant-numeric: tabular-nums; }
+.btn-secondary {
+  color: var(--forest);
+  background: var(--white);
+  border: 1.5px solid var(--mint-200);
+  font-size: 16px;
+  font-weight: 700;
+  min-height: 52px;
+}
+.btn-secondary.copied { border-color: var(--green); color: var(--forest-deep); background: var(--mint-50); }
+.btn-link {
+  color: var(--forest-deep);
+  background: var(--mint-100);
+  border: 1.5px solid var(--mint-200);
+  font-size: 16.5px;
+  font-weight: 800;
+  min-height: 54px;
+  flex-direction: row;
+  gap: 6px;
+  margin-bottom: 16px;
+}
+.btn-link svg { width: 18px; height: 18px; }
+
+.cta-note {
+  margin: 4px 2px 0;
+  text-align: center;
+  font-size: 13.5px;
+  line-height: 1.7;
+  color: var(--ink-soft);
+}
+.foot {
+  padding: 22px 28px 4px;
+  text-align: center;
+  font-size: 13px;
+  line-height: 1.7;
+  color: var(--ink-soft);
+}
+.foot a { color: var(--forest); font-weight: 700; text-decoration: underline; text-underline-offset: 2px; }
+
+/* ── 함께해 주신 분들 · 후원자 명단 ── */
+[hidden] { display: none !important; }
+.donors { padding: 38px 16px 0; }
+.donor-head { text-align: center; padding: 0 6px; }
+.donor-pill {
+  display: inline-block;
+  margin: 0 0 10px;
+  padding: 3px 13px;
+  font-family: Jua, Pretendard, sans-serif;
+  font-size: 14px;
+  letter-spacing: 0.01em;
+  color: var(--forest-deep);
+  background: var(--mint-100);
+  border: 1px solid var(--mint-200);
+  border-radius: 999px;
+}
+.donor-head h2 {
+  margin: 0 0 10px;
+  font-family: Hahmlet, "Nanum Myeongjo", serif;
+  font-weight: 800;
+  font-size: 25px;
+  line-height: 1.4;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
+.donor-sub {
+  margin: 0 auto;
+  max-width: 31ch;
+  font-size: 15.5px;
+  line-height: 1.72;
+  font-weight: 500;
+  color: var(--ink-soft);
+}
+.donor-count {
+  display: flex;
+  width: fit-content;
+  margin: 18px auto 12px;
+  padding: 5px 16px;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--forest-deep);
+  background: var(--sun);
+  border: 1px solid var(--gold);
+  border-radius: 999px;
+}
+.donor-count b { font-weight: 800; font-variant-numeric: tabular-nums; }
+
+.donor-empty {
+  margin-top: 20px;
+  padding: 30px 20px 27px;
+  text-align: center;
+  background:
+    radial-gradient(90% 80% at 50% 0%, #FFF8E6 0%, rgba(255, 248, 230, 0) 62%),
+    linear-gradient(180deg, var(--mint-100) 0%, #F8FCF9 48%, var(--white) 100%);
+  border: 1.5px solid var(--mint-200);
+  border-radius: 26px;
+  box-shadow: 0 18px 36px -26px rgba(46, 90, 64, .5);
+}
+.donor-leaf { display: block; width: 54px; height: 54px; margin: 0 auto 12px; }
+.donor-empty-title {
+  margin: 0 0 6px;
+  font-family: Hahmlet, "Nanum Myeongjo", serif;
+  font-weight: 800;
+  font-size: 18.5px;
+  line-height: 1.5;
+  letter-spacing: -0.02em;
+  color: var(--forest-deep);
+  text-wrap: balance;
+}
+.donor-empty-text {
+  margin: 0 auto;
+  max-width: 28ch;
+  font-size: 14.5px;
+  line-height: 1.72;
+  color: var(--ink-soft);
+}
+
+.donor-grid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+.donor-card {
+  min-width: 0;
+  padding: 14px 13px 13px;
+  background: linear-gradient(180deg, #F4FAF6 0%, var(--white) 72%);
+  border: 1.5px solid var(--mint-200);
+  border-radius: 18px;
+  box-shadow: 0 10px 20px -16px rgba(46, 90, 64, .48);
+  text-align: left;
+}
+.donor-top { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 7px; }
+.donor-name {
+  min-width: 0;
+  font-family: Hahmlet, "Nanum Myeongjo", serif;
+  font-weight: 800;
+  font-size: 16.5px;
+  line-height: 1.35;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+  overflow-wrap: anywhere;
+}
+.donor-tag {
+  flex: none;
+  display: inline-block;
+  padding: 1px 8px;
+  font-size: 11.5px;
+  font-weight: 700;
+  line-height: 1.6;
+  color: var(--forest-deep);
+  background: var(--mint-100);
+  border: 1px solid var(--mint-200);
+  border-radius: 999px;
+  white-space: nowrap;
+}
+.donor-date {
+  margin: 5px 0 0;
+  font-size: 12.5px;
+  font-weight: 600;
+  line-height: 1.5;
+  color: var(--ink-soft);
+  font-variant-numeric: tabular-nums;
+}
+.donor-note {
+  margin: 8px 0 0;
+  padding-top: 8px;
+  border-top: 1px dashed var(--line);
+  font-size: 13.5px;
+  line-height: 1.6;
+  color: var(--ink-soft);
+  overflow-wrap: anywhere;
+}
+.donor-privacy {
+  margin: 16px 6px 0;
+  text-align: center;
+  font-size: 12.5px;
+  line-height: 1.7;
+  color: var(--ink-soft);
+}
+
+/* 토스트 */
+.toast {
+  position: fixed;
+  left: 50%;
+  bottom: calc(22px + env(safe-area-inset-bottom));
+  z-index: 50;
+  max-width: calc(100% - 32px);
+  padding: 12px 20px;
+  border-radius: 999px;
+  background: var(--forest-deep);
+  color: #FFFFFF;
+  font-size: 14.5px;
+  font-weight: 700;
+  line-height: 1.45;
+  text-align: center;
+  box-shadow: 0 14px 28px rgba(0, 0, 0, .28);
+  opacity: 0;
+  transform: translate(-50%, 14px);
+  pointer-events: none;
+  transition: opacity .22s ease, transform .22s ease;
+}
+.toast.show { opacity: 1; transform: translate(-50%, 0); }
+.toast.warn { background: #7A4A12; }
+
+/* 부드러운 등장 */
+.js .reveal { opacity: 0; transform: translateY(16px); transition: opacity .65s ease, transform .65s cubic-bezier(.2, .7, .2, 1); }
+.js .reveal.in { opacity: 1; transform: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .js .reveal { opacity: 1; transform: none; transition: none; }
+  .scroll-hint svg { animation: none; }
+  .benefit, .btn, .account { transition: none; }
+}
+</style>
+</head>
+<body>
+
+<div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+<div class="page">
+
+  <!-- 표지 -->
+  <header class="hero">
+    <img class="hero-img" src="hero.png" width="1024" height="1024"
+         alt="햇살이 쏟아지는 순백의 숲 속에서 희망차게 미소 짓는 흰 사슴 사숨이. 뿔에는 초록 새싹이, 민트색 목걸이에는 진주빛 폐암 인식 리본이 달려 있다.">
+    <div class="hero-copy">
+      <p class="hero-kicker">한국폐암환우협회 후원 캠페인</p>
+      <h1>한 숨씩,<br><em>함께</em> 쉬어요</h1>
+      <p class="hero-sub">사단법인 설립, 왜 꼭 필요하고 왜 지금 후원이 필요한지 — 사숨이가 들려주는 이야기</p>
+      <p class="scroll-hint" aria-hidden="true">
+        아래로 내려 읽어 주세요
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 9l7 7 7-7"/></svg>
+      </p>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- 1장 -->
+    <section class="chapter" id="chapter-1" aria-labelledby="ch1-title">
+      <figure class="panel reveal">
+        <img src="scene1.png" width="1344" height="756"
+             alt="아침 햇살이 비치는 숲길을 산책하는 흰 사슴 사숨이. 길가에는 체크무늬 피크닉 돗자리와 바구니, 보온병, 머그컵이 있고 멀리 부모와 아이가 손을 잡고 걷고 있다.">
+      </figure>
+      <div class="bubble-wrap reveal">
+        <div class="bubble">
+          <span class="who">사숨이</span>
+          <p>좋은 아침이에요! 오늘도 이렇게 함께 걸을 수 있어서 참 다행이에요.</p>
+        </div>
+      </div>
+      <div class="chapter-head reveal">
+        <p class="chap-no">1장</p>
+        <h2 id="ch1-title">폐암 환우의<br>평범하고 소중한 일상</h2>
+      </div>
+      <div class="narr reveal">
+        <p>아침 햇살이 부드럽게 내려앉은 숲길.<br>사숨이는 오늘도 천천히, 그러나 씩씩하게 걸어 나옵니다.</p>
+        <p>따뜻한 차 한 잔, 손잡고 걷는 가족, 맑은 공기 한 모금.<br><span class="hl">환우에게 이런 평범한 하루는 작은 기적입니다.</span></p>
+        <p class="soft">숨을 쉬는 것 하나하나가 소중한 선물이라는 걸, 사숨이는 알고 있습니다.</p>
+      </div>
+    </section>
+
+    <div class="divider" aria-hidden="true">
+      <svg viewBox="0 0 170 30" fill="none">
+        <path d="M84 15H56" stroke="#CBE3D1" stroke-width="2" stroke-linecap="round"/>
+        <path d="M86 15H114" stroke="#CBE3D1" stroke-width="2" stroke-linecap="round"/>
+        <path d="M58 15c-7-8-15-8-20-4 5 6 12 8 20 4z" fill="#CBE3D1"/>
+        <path d="M112 15c7-8 15-8 20-4-5 6-12 8-20 4z" fill="#CBE3D1"/>
+        <path d="M48 15c-5 6-11 7-15 4 4-5 9-6 15-4z" fill="#EBF5EE"/>
+        <path d="M122 15c5 6 11 7 15 4-4-5-9-6-15-4z" fill="#EBF5EE"/>
+        <circle cx="85" cy="15" r="5.2" fill="#F4D58D" stroke="#E2C274" stroke-width="1.4"/>
+        <path d="M85 4v3M85 23v3M74 15h3M93 15h3" stroke="#F4D58D" stroke-width="1.8" stroke-linecap="round"/>
+      </svg>
+    </div>
+
+    <!-- 2장 -->
+    <section class="chapter" id="chapter-2" aria-labelledby="ch2-title">
+      <figure class="panel reveal">
+        <img src="scene2.png" width="1344" height="756"
+             alt="아침빛이 비치는 숲길을 힘차게 앞으로 내딛는 흰 사슴 사숨이. 뿔 위 새싹이 반짝이고 길 양옆으로 연한 초록 새순과 반짝이가 흩날린다.">
+      </figure>
+      <div class="bubble-wrap reveal">
+        <div class="bubble">
+          <span class="who">사숨이</span>
+          <p>쉼표가 있어도 괜찮아요. 한 걸음씩, 새 희망을 향해 같이 가요!</p>
+        </div>
+      </div>
+      <div class="chapter-head reveal">
+        <p class="chap-no">2장</p>
+        <h2 id="ch2-title">치료의 지속과<br>새로운 신약에 대한 희망</h2>
+      </div>
+      <div class="narr reveal">
+        <p>폐암과의 싸움은 하루아침에 끝나지 않습니다.<br>치료를 이어 가는 길은 길고, 때로는 지치고 두렵습니다.</p>
+        <p>하지만 그 길 끝에는 <span class="hl">새로운 희망이 자라고 있습니다.</span><br>더 나은 신약, 더 오래 함께할 수 있는 치료, 다시 일상으로 돌아갈 수 있는 가능성.</p>
+        <p class="soft">그 희망을 놓지 않도록 곁을 지키는 일 — 사숨이의 약속입니다.</p>
+      </div>
+    </section>
+
+    <div class="divider" aria-hidden="true">
+      <svg viewBox="0 0 170 30" fill="none">
+        <path d="M84 15H56" stroke="#CBE3D1" stroke-width="2" stroke-linecap="round"/>
+        <path d="M86 15H114" stroke="#CBE3D1" stroke-width="2" stroke-linecap="round"/>
+        <path d="M58 15c-7-8-15-8-20-4 5 6 12 8 20 4z" fill="#CBE3D1"/>
+        <path d="M112 15c7-8 15-8 20-4-5 6-12 8-20 4z" fill="#CBE3D1"/>
+        <path d="M48 15c-5 6-11 7-15 4 4-5 9-6 15-4z" fill="#EBF5EE"/>
+        <path d="M122 15c5 6 11 7 15 4-4-5-9-6-15-4z" fill="#EBF5EE"/>
+        <circle cx="85" cy="15" r="5.2" fill="#F4D58D" stroke="#E2C274" stroke-width="1.4"/>
+        <path d="M85 4v3M85 23v3M74 15h3M93 15h3" stroke="#F4D58D" stroke-width="1.8" stroke-linecap="round"/>
+      </svg>
+    </div>
+
+    <!-- 3장 -->
+    <section class="chapter" id="chapter-3" aria-labelledby="ch3-title">
+      <figure class="panel reveal">
+        <img src="scene3.png" width="1344" height="756"
+             alt="햇살 드는 숲속 나무 그루터기 위에 올라선 흰 사슴 사숨이가 민트색 확성기를 들고 환하게 외친다. 그 아래 토끼, 고슴도치, 다람쥐, 작은 새가 귀 기울여 듣고 있다.">
+      </figure>
+      <div class="bubble-wrap reveal">
+        <div class="bubble">
+          <span class="who">사숨이</span>
+          <p>작은 목소리도 모이면 커져요. 환우들의 이야기를 함께 전해 주세요!</p>
+        </div>
+      </div>
+      <div class="chapter-head reveal">
+        <p class="chap-no">3장</p>
+        <h2 id="ch3-title">치료 정보와 임상시험,<br>건강보험 정책에 환자의<br>목소리가 필요한 이유</h2>
+      </div>
+      <div class="narr reveal">
+        <p>좋은 치료가 있어도, <span class="hl">그 정보가 환자에게 닿지 않으면 소용이 없습니다.</span></p>
+        <p>새로운 임상시험의 기회, 치료제를 쓸 수 있는 건강보험의 기준.<br>이 모든 것은 환자의 목소리로부터 시작됩니다.</p>
+        <p>치료 정보와 임상시험, 건강보험 정책 — 정책의 방향이 정해지는 자리에 환자의 이야기가 있어야 합니다.</p>
+        <p class="soft">한 사람의 목소리는 작아도, 함께 모이면 정책을 움직입니다.</p>
+      </div>
+    </section>
+
+    <div class="divider" aria-hidden="true">
+      <svg viewBox="0 0 170 30" fill="none">
+        <path d="M84 15H56" stroke="#CBE3D1" stroke-width="2" stroke-linecap="round"/>
+        <path d="M86 15H114" stroke="#CBE3D1" stroke-width="2" stroke-linecap="round"/>
+        <path d="M58 15c-7-8-15-8-20-4 5 6 12 8 20 4z" fill="#CBE3D1"/>
+        <path d="M112 15c7-8 15-8 20-4-5 6-12 8-20 4z" fill="#CBE3D1"/>
+        <path d="M48 15c-5 6-11 7-15 4 4-5 9-6 15-4z" fill="#EBF5EE"/>
+        <path d="M122 15c5 6 11 7 15 4-4-5-9-6-15-4z" fill="#EBF5EE"/>
+        <circle cx="85" cy="15" r="5.2" fill="#F4D58D" stroke="#E2C274" stroke-width="1.4"/>
+        <path d="M85 4v3M85 23v3M74 15h3M93 15h3" stroke="#F4D58D" stroke-width="1.8" stroke-linecap="round"/>
+      </svg>
+    </div>
+
+    <!-- 4장 -->
+    <section class="chapter" id="chapter-4" aria-labelledby="ch4-title">
+      <figure class="panel reveal">
+        <img src="scene4.png" width="1024" height="1024"
+             alt="숲속 햇살 아래 든든하게 서 있는 유리 온실 나무 정자. 그 앞으로 반짝이는 흰빛 민트빛 디딤돌 일곱 개가 놓여 있고, 흰 사슴 사숨이가 자랑스럽게 웃으며 정자를 가리키고 있다.">
+      </figure>
+      <div class="bubble-wrap reveal">
+        <div class="bubble">
+          <span class="who">사숨이</span>
+          <p>이제 이 이야기의 핵심! 사단법인이 세워지면 달라지는 일곱 가지를 하나씩 볼까요?</p>
+        </div>
+      </div>
+      <div class="chapter-head reveal">
+        <p class="chap-no">4장</p>
+        <h2 id="ch4-title">사단법인 설립의<br>구체적인 7가지 장점</h2>
+      </div>
+      <div class="narr reveal">
+        <p>이 모든 일을 꾸준히, 투명하게, 오래 해 나가려면 탄탄한 울타리가 필요합니다. 그 울타리가 바로 <span class="hl">사단법인</span>입니다.</p>
+        <p class="soft">사단법인이 세워지면 달라지는 일곱 가지를 정리했습니다.</p>
+      </div>
+
+      <p class="benefit-hint reveal" id="benefitHint">마음에 닿는 항목을 눌러 표시해 보세요 · <b><span id="benefitCount">0</span> / 7</b></p>
+
+      <div class="benefits" role="group" aria-label="사단법인 설립의 7가지 장점">
+
+        <button class="benefit reveal" type="button" aria-pressed="false" data-n="1">
+          <span class="benefit-top">
+            <span class="benefit-num" aria-hidden="true">1</span>
+            <span class="benefit-name">후원금 확대</span>
+            <span class="benefit-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+          </span>
+          <span class="benefit-row">
+            <span class="benefit-label">구체적 내용</span>
+            <span class="benefit-val">개인·기업의 정기후원 및 사업별 후원 기반 마련</span>
+          </span>
+          <span class="benefit-row effect">
+            <span class="benefit-label">기대 효과</span>
+            <span class="benefit-val">상담·교육·지원 사업을 꾸준히 운영</span>
+          </span>
+        </button>
+
+        <button class="benefit reveal" type="button" aria-pressed="false" data-n="2">
+          <span class="benefit-top">
+            <span class="benefit-num" aria-hidden="true">2</span>
+            <span class="benefit-name">기부금영수증</span>
+            <span class="benefit-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+          </span>
+          <span class="benefit-row">
+            <span class="benefit-label">구체적 내용</span>
+            <span class="benefit-val">별도 공익법인 지정 등 요건 충족 시 세제 혜택이 있는 기부금영수증 발급 가능</span>
+          </span>
+          <span class="benefit-row effect">
+            <span class="benefit-label">기대 효과</span>
+            <span class="benefit-val">후원에 참여할 동기 확대</span>
+          </span>
+        </button>
+
+        <button class="benefit reveal" type="button" aria-pressed="false" data-n="3">
+          <span class="benefit-top">
+            <span class="benefit-num" aria-hidden="true">3</span>
+            <span class="benefit-name">제약회사 협력</span>
+            <span class="benefit-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+          </span>
+          <span class="benefit-row">
+            <span class="benefit-label">구체적 내용</span>
+            <span class="benefit-val">독립적인 질환 교육, 환자 지원 사업에 대한 후원 협력 검토</span>
+          </span>
+          <span class="benefit-row effect">
+            <span class="benefit-label">기대 효과</span>
+            <span class="benefit-val">치료 정보와 교육 기회 확대</span>
+          </span>
+        </button>
+
+        <button class="benefit reveal" type="button" aria-pressed="false" data-n="4">
+          <span class="benefit-top">
+            <span class="benefit-num" aria-hidden="true">4</span>
+            <span class="benefit-name">직원 고용</span>
+            <span class="benefit-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+          </span>
+          <span class="benefit-row">
+            <span class="benefit-label">구체적 내용</span>
+            <span class="benefit-val">사무국장, 상담 담당자, 사업 담당자 등 전문 인력 채용</span>
+          </span>
+          <span class="benefit-row effect">
+            <span class="benefit-label">기대 효과</span>
+            <span class="benefit-val">환자 문의에 지속적으로 대응</span>
+          </span>
+        </button>
+
+        <button class="benefit reveal" type="button" aria-pressed="false" data-n="5">
+          <span class="benefit-top">
+            <span class="benefit-num" aria-hidden="true">5</span>
+            <span class="benefit-name">정부 지원</span>
+            <span class="benefit-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+          </span>
+          <span class="benefit-row">
+            <span class="benefit-label">구체적 내용</span>
+            <span class="benefit-val">공모 자격에 맞는 정부·지자체 지원사업 신청</span>
+          </span>
+          <span class="benefit-row effect">
+            <span class="benefit-label">기대 효과</span>
+            <span class="benefit-val">새로운 환자 지원 프로그램 운영 기회</span>
+          </span>
+        </button>
+
+        <button class="benefit reveal" type="button" aria-pressed="false" data-n="6">
+          <span class="benefit-top">
+            <span class="benefit-num" aria-hidden="true">6</span>
+            <span class="benefit-name">신약 접근성 개선</span>
+            <span class="benefit-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+          </span>
+          <span class="benefit-row">
+            <span class="benefit-label">구체적 내용</span>
+            <span class="benefit-val">환자 의견을 모아 심평원·보건복지부 등에 전달</span>
+          </span>
+          <span class="benefit-row effect">
+            <span class="benefit-label">기대 효과</span>
+            <span class="benefit-val">건강보험 급여 관련 환자 목소리 반영 노력</span>
+          </span>
+        </button>
+
+        <button class="benefit reveal" type="button" aria-pressed="false" data-n="7">
+          <span class="benefit-top">
+            <span class="benefit-num" aria-hidden="true">7</span>
+            <span class="benefit-name">사회적 신뢰도</span>
+            <span class="benefit-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+          </span>
+          <span class="benefit-row">
+            <span class="benefit-label">구체적 내용</span>
+            <span class="benefit-val">법인 명의 계좌·계약·회계 운영 및 감독 체계 마련</span>
+          </span>
+          <span class="benefit-row effect">
+            <span class="benefit-label">기대 효과</span>
+            <span class="benefit-val">후원금 사용 내역을 투명하게 관리</span>
+          </span>
+        </button>
+
+      </div>
+
+      <!-- 핵심 메시지 강조 카드 -->
+      <aside class="callout reveal" aria-label="핵심 메시지">
+        <svg class="callout-sun" viewBox="0 0 124 124" aria-hidden="true">
+          <circle cx="100" cy="24" r="21" fill="#F4D58D"/>
+          <circle cx="100" cy="24" r="28" fill="none" stroke="#FFE9A8" stroke-width="1.6" opacity=".55"/>
+          <g stroke="#F4D58D" stroke-width="3.4" stroke-linecap="round" opacity=".75">
+            <path d="M72 24H58"/>
+            <path d="M81 46l-9 9"/>
+            <path d="M79 6l-7-7"/>
+            <path d="M92 54l-4 11"/>
+          </g>
+        </svg>
+        <p class="callout-kicker">일곱 가지 장점을 한 줄로 줄이면</p>
+        <h3>그래서, 사단법인은<br><span class="underline">꼭 만들어야 합니다!</span></h3>
+        <p>하지만 혼자서는 할 수 없습니다. 사단법인 설립을 현실로 만들기 위해 <b>지금, 여러분의 후원이 꼭 필요합니다.</b></p>
+      </aside>
+    </section>
+
+    <div class="divider" aria-hidden="true">
+      <svg viewBox="0 0 170 30" fill="none">
+        <path d="M84 15H56" stroke="#CBE3D1" stroke-width="2" stroke-linecap="round"/>
+        <path d="M86 15H114" stroke="#CBE3D1" stroke-width="2" stroke-linecap="round"/>
+        <path d="M58 15c-7-8-15-8-20-4 5 6 12 8 20 4z" fill="#CBE3D1"/>
+        <path d="M112 15c7-8 15-8 20-4-5 6-12 8-20 4z" fill="#CBE3D1"/>
+        <path d="M48 15c-5 6-11 7-15 4 4-5 9-6 15-4z" fill="#EBF5EE"/>
+        <path d="M122 15c5 6 11 7 15 4-4-5-9-6-15-4z" fill="#EBF5EE"/>
+        <circle cx="85" cy="15" r="5.2" fill="#F4D58D" stroke="#E2C274" stroke-width="1.4"/>
+        <path d="M85 4v3M85 23v3M74 15h3M93 15h3" stroke="#F4D58D" stroke-width="1.8" stroke-linecap="round"/>
+      </svg>
+    </div>
+
+    <!-- 5장 -->
+    <section class="chapter" id="chapter-5" aria-labelledby="ch5-title">
+      <figure class="panel reveal">
+        <img src="scene5.png" width="1024" height="1024"
+             alt="눈 덮인 숲 위로 새해의 첫 햇살이 번지는 가운데, 흰 사슴 사숨이가 두 앞발을 모아 정중히 고개 숙여 감사 인사를 한다. 주위로 진주빛 하트와 금빛 햇살이 흩날린다.">
+      </figure>
+      <div class="bubble-wrap reveal">
+        <div class="bubble">
+          <span class="who">사숨이</span>
+          <p>새해에도 함께해 주세요. 작은 마음 하나하나가 모여 사단법인을 세웁니다. 고맙습니다!</p>
+        </div>
+      </div>
+      <div class="chapter-head reveal">
+        <p class="chap-no">5장</p>
+        <h2 id="ch5-title">새해 후원 요청</h2>
+      </div>
+      <div class="narr reveal">
+        <p>눈 덮인 숲 위로 새해의 첫 햇살이 번집니다.<br>지난 한 해를 견뎌 낸 환우에게, 그리고 올해 새로 싸움을 시작할 환우에게 — 이 햇살처럼 따뜻한 새해가 되기를 빕니다.</p>
+        <p>사숨이가 정중히 고개 숙여 부탁드립니다.<br><span class="hl">사단법인은 꼭 만들어야 합니다.</span> 그리고 그 시작을 위해, 지금 여러분의 손길이 필요합니다.</p>
+      </div>
+      <div class="pledge reveal">
+        <p>올해의 후원 한 번이<br>‘사단법인 한국폐암환우협회’를 세우는<br>가장 큰 힘이 됩니다.</p>
+      </div>
+    </section>
+
+    <div class="divider" aria-hidden="true">
+      <svg viewBox="0 0 170 30" fill="none">
+        <path d="M84 15H56" stroke="#CBE3D1" stroke-width="2" stroke-linecap="round"/>
+        <path d="M86 15H114" stroke="#CBE3D1" stroke-width="2" stroke-linecap="round"/>
+        <path d="M58 15c-7-8-15-8-20-4 5 6 12 8 20 4z" fill="#CBE3D1"/>
+        <path d="M112 15c7-8 15-8 20-4-5 6-12 8-20 4z" fill="#CBE3D1"/>
+        <path d="M48 15c-5 6-11 7-15 4 4-5 9-6 15-4z" fill="#EBF5EE"/>
+        <path d="M122 15c5 6 11 7 15 4-4-5-9-6-15-4z" fill="#EBF5EE"/>
+        <circle cx="85" cy="15" r="5.2" fill="#F4D58D" stroke="#E2C274" stroke-width="1.4"/>
+        <path d="M85 4v3M85 23v3M74 15h3M93 15h3" stroke="#F4D58D" stroke-width="1.8" stroke-linecap="round"/>
+      </svg>
+    </div>
+
+    <!-- 후원 안내 -->
+    <section class="cta-wrap" aria-labelledby="cta-title">
+      <div class="cta reveal">
+        <p class="cta-kicker">새해 후원 요청</p>
+        <h2 id="cta-title">함께 세워 주세요,<br>사단법인 한국폐암환우협회</h2>
+        <p class="cta-lead">올해의 후원 한 번이 ‘사단법인 한국폐암환우협회’를 세우는 가장 큰 힘이 됩니다.</p>
+
+        <div class="account" id="accountBox" role="button" tabindex="0"
+             aria-label="후원 계좌 KEB하나은행 447-910068-73205, 예금주 한국폐암환우협회. 누르면 계좌가 복사됩니다.">
+          <span class="acct-label">후원 계좌</span>
+          <span class="acct-bank">KEB하나은행</span>
+          <span class="acct-num" id="acctNum">447-910068-73205</span>
+          <span class="acct-holder">예금주 · 한국폐암환우협회</span>
+          <span class="acct-tap" id="acctTap">계좌를 눌러도 복사돼요</span>
+        </div>
+
+        <button class="btn btn-primary" id="copyBtn" type="button">
+          <span class="btn-row">
+            <svg class="ico-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A2.5 2.5 0 0 1 7.5 4H15"/></svg>
+            <svg class="ico-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+            <span class="btn-label" id="copyBtnLabel">후원계좌 복사</span>
+          </span>
+          <span class="btn-sub">KEB하나은행 447-910068-73205</span>
+        </button>
+
+        <button class="btn btn-secondary" id="copyNumBtn" type="button">계좌번호만 복사</button>
+
+        <a class="btn btn-link" href="https://www.lungcapa.kr/" target="_blank" rel="noopener">
+          한국폐암환우협회 홈페이지
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"/><path d="M9 7h8v8"/></svg>
+        </a>
+
+        <p class="cta-note">복사 버튼이 동작하지 않으면 계좌번호를 길게 눌러 선택한 뒤 복사해 주세요.<br>정확한 후원 안내와 기부금영수증 발급 등 세부 사항은 협회 공식 홈페이지에서 확인해 주세요.</p>
+      </div>
+    </section>
+
+    <!-- 함께해 주신 분들 · 후원자 명단 -->
+    <section class="donors" id="donors" aria-labelledby="donors-title">
+      <header class="donor-head reveal">
+        <p class="donor-pill">후원자 명단</p>
+        <h2 id="donors-title">함께해 주신 분들</h2>
+        <p class="donor-sub">사단법인 한국폐암환우협회의 첫걸음을 응원해 주시는 소중한 후원자 명단입니다.</p>
+      </header>
+
+      <!-- 후원자가 아직 없을 때 (기본 상태) -->
+      <div class="donor-empty reveal" id="donorEmpty">
+        <svg class="donor-leaf" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <path d="M32 57V27" stroke="#528B68" stroke-width="2.6" stroke-linecap="round"/>
+          <path d="M32 40C22 41 12 34 10 22C21 21 30 28 32 40Z" fill="#8FC5A2"/>
+          <path d="M32 46C41 46 50 40 52 29C42 28 34 35 32 46Z" fill="#CBE3D1"/>
+          <path d="M32 29C31 20 36 13 45 10C46 19 41 26 32 29Z" fill="#528B68"/>
+          <circle cx="50" cy="12" r="3.4" fill="#F4D58D"/>
+          <circle cx="50" cy="12" r="6" stroke="#F4D58D" stroke-width="1.4" opacity=".55"/>
+        </svg>
+        <p class="donor-empty-title">첫 번째 후원자의 이름을 기다리고 있어요</p>
+        <p class="donor-empty-text">함께해 주시는 분들의 소중한 이름을 이곳에 감사히 새기겠습니다.</p>
+      </div>
+
+      <!-- 후원자 값이 저장되어 있으면 여기에 그린다 -->
+      <p class="donor-count" id="donorSummary" hidden>총 <b id="donorCount">0</b>명 함께함</p>
+      <ul class="donor-grid" id="donorGrid" aria-label="후원자 명단" hidden></ul>
+
+      <p class="donor-privacy reveal">후원자 명단은 원하시는 분에 한해 마스킹(예: 홍*동)·닉네임·익명으로 공개됩니다.</p>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p>이 페이지는 한국폐암환우협회 후원 캠페인 안내를 위해 만든 이야기 형식의 홍보물입니다.<br>후원 문의는 <a href="https://www.lungcapa.kr/" target="_blank" rel="noopener">한국폐암환우협회 홈페이지</a>를 확인해 주세요.</p>
+  </footer>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function () {
+  'use strict';
+
+  var ACCOUNT_FULL = 'KEB하나은행 447-910068-73205';
+  var ACCOUNT_NUM  = '447-910068-73205';
+
+  var docEl = document.documentElement;
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  var resetTimer = null;
+  var numResetTimer = null;
+  var acctResetTimer = null;
+
+  /* ── 토스트 ── */
+  function showToast(message, warn) {
+    if (!toastEl) return;
+    toastEl.textContent = message;
+    toastEl.classList.toggle('warn', !!warn);
+    toastEl.classList.add('show');
+    if (toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toastEl.classList.remove('show'); }, 2600);
+  }
+
+  /* ── 복사: 보이지 않는 textarea + execCommand('copy') ──
+     (이 화면에서는 navigator.clipboard가 동작하지 않아 쓰지 않는다.
+      실패하면 계좌번호를 화면에서 길게 눌러 선택해 복사하게 안내한다.) ── */
+  function copyViaTextarea(text) {
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly', '');
+    ta.style.position = 'fixed';
+    ta.style.top = '0';
+    ta.style.left = '0';
+    ta.style.width = '1px';
+    ta.style.height = '1px';
+    ta.style.padding = '0';
+    ta.style.border = '0';
+    ta.style.outline = 'none';
+    ta.style.opacity = '0';
+    ta.style.fontSize = '16px';
+    document.body.appendChild(ta);
+    var ok = false;
+    try {
+      ta.focus();
+      ta.select();
+      ta.setSelectionRange(0, text.length);
+      ok = document.execCommand('copy');
+    } catch (e) {
+      ok = false;
+    }
+    document.body.removeChild(ta);
+    return ok;
+  }
+
+  function copyText(text, done) {
+    var ok = false;
+    try { ok = copyViaTextarea(text); } catch (e) { ok = false; }
+    done(ok);
+  }
+
+  function selectNumberForManualCopy() {
+    var el = document.getElementById('acctNum');
+    if (!el || !window.getSelection || !document.createRange) return;
+    try {
+      var range = document.createRange();
+      range.selectNodeContents(el);
+      var sel = window.getSelection();
+      sel.removeAllRanges();
+      sel.addRange(range);
+      showToast('복사가 안 됐어요. 계좌번호를 길게 눌러 복사해 주세요.', true);
+    } catch (e) {
+      showToast('복사가 안 됐어요. 계좌번호를 길게 눌러 복사해 주세요.', true);
+    }
+  }
+
+  /* ── 후원계좌 복사 버튼 ── */
+  var copyBtn = document.getElementById('copyBtn');
+  var copyBtnLabel = document.getElementById('copyBtnLabel');
+  if (copyBtn) {
+    copyBtn.addEventListener('click', function () {
+      copyText(ACCOUNT_FULL, function (ok) {
+        if (ok) {
+          copyBtn.classList.add('copied');
+          if (copyBtnLabel) copyBtnLabel.textContent = '복사했어요!';
+          showToast('후원계좌를 복사했어요. 은행 앱에 붙여넣어 주세요.');
+          if (resetTimer) clearTimeout(resetTimer);
+          resetTimer = setTimeout(function () {
+            copyBtn.classList.remove('copied');
+            if (copyBtnLabel) copyBtnLabel.textContent = '후원계좌 복사';
+          }, 2400);
+        } else {
+          selectNumberForManualCopy();
+        }
+      });
+    });
+  }
+
+  /* ── 계좌번호만 복사 ── */
+  var copyNumBtn = document.getElementById('copyNumBtn');
+  if (copyNumBtn) {
+    copyNumBtn.addEventListener('click', function () {
+      copyText(ACCOUNT_NUM, function (ok) {
+        if (ok) {
+          copyNumBtn.classList.add('copied');
+          copyNumBtn.textContent = '계좌번호를 복사했어요!';
+          showToast('계좌번호 447-910068-73205 를 복사했어요.');
+          if (numResetTimer) clearTimeout(numResetTimer);
+          numResetTimer = setTimeout(function () {
+            copyNumBtn.classList.remove('copied');
+            copyNumBtn.textContent = '계좌번호만 복사';
+          }, 2400);
+        } else {
+          selectNumberForManualCopy();
+        }
+      });
+    });
+  }
+
+  /* ── 계좌 상자 누르면 복사 ── */
+  var accountBox = document.getElementById('accountBox');
+  var acctTap = document.getElementById('acctTap');
+  if (accountBox) {
+    var doAccountCopy = function () {
+      copyText(ACCOUNT_FULL, function (ok) {
+        if (ok) {
+          accountBox.classList.add('copied');
+          if (acctTap) acctTap.textContent = '복사했어요! 은행 앱에 붙여넣어 주세요';
+          showToast('후원계좌를 복사했어요. 은행 앱에 붙여넣어 주세요.');
+          if (acctResetTimer) clearTimeout(acctResetTimer);
+          acctResetTimer = setTimeout(function () {
+            accountBox.classList.remove('copied');
+            if (acctTap) acctTap.textContent = '계좌를 눌러도 복사돼요';
+          }, 2400);
+        } else {
+          selectNumberForManualCopy();
+        }
+      });
+    };
+    accountBox.addEventListener('click', doAccountCopy);
+    accountBox.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        doAccountCopy();
+      }
+    });
+  }
+
+  /* ── 7가지 장점: 눌러서 표시(항목별 localStorage 저장) ── */
+  var benefits = Array.prototype.slice.call(document.querySelectorAll('.benefit'));
+  var countEl = document.getElementById('benefitCount');
+
+  function storageKey(n) { return 'lungcapa-benefit-' + n; }
+
+  function readPicked(card) {
+    try { return localStorage.getItem(storageKey(card.getAttribute('data-n'))) === '1'; }
+    catch (e) { return false; }
+  }
+  function writePicked(card, on) {
+    try { localStorage.setItem(storageKey(card.getAttribute('data-n')), on ? '1' : '0'); }
+    catch (e) { /* 저장이 막힌 곳(보기 전용 링크 등)에서는 표시만 */ }
+  }
+  function updateCount() {
+    if (!countEl) return;
+    var n = benefits.filter(function (c) { return c.classList.contains('picked'); }).length;
+    countEl.textContent = String(n);
+  }
+
+  benefits.forEach(function (card) {
+    if (readPicked(card)) {
+      card.classList.add('picked');
+      card.setAttribute('aria-pressed', 'true');
+    }
+    card.addEventListener('click', function () {
+      var on = !card.classList.contains('picked');
+      card.classList.toggle('picked', on);
+      card.setAttribute('aria-pressed', on ? 'true' : 'false');
+      writePicked(card, on);
+      updateCount();
+      if (on && benefits.every(function (c) { return c.classList.contains('picked'); })) {
+        showToast('일곱 가지를 모두 살펴보셨어요. 이제 후원으로 함께해 주세요!');
+      }
+    });
+  });
+  updateCount();
+
+  /* ── 함께해 주신 분들 · 후원자 명단 ──
+     localStorage의 개별 키(lungcapa-donor-001, 002 …)에 JSON으로 저장된
+     후원자 정보를 읽고, 없으면 공개 배포용 donors.json을 읽어 화면에 그린다.
+     후원자 값은 전부 textContent로만 넣어 HTML로 해석되지 않게 한다. */
+  var DONOR_PREFIX = 'lungcapa-donor-';
+  var donorEmptyEl = document.getElementById('donorEmpty');
+  var donorSummaryEl = document.getElementById('donorSummary');
+  var donorCountEl = document.getElementById('donorCount');
+  var donorGridEl = document.getElementById('donorGrid');
+
+  function normalizeDonor(item) {
+    if (!item || typeof item !== 'object') return null;
+    var name = (typeof item.name === 'string') ? item.name.trim() : '';
+    if (!name) return null;
+    return {
+      name: name,
+      label: (typeof item.label === 'string') ? item.label.trim() : '',
+      date: (typeof item.date === 'string') ? item.date.trim() : '',
+      note: (typeof item.note === 'string') ? item.note.trim() : ''
+    };
+  }
+
+  function readDonors() {
+    var keys = [];
+    try {
+      for (var i = 0; i < localStorage.length; i++) {
+        var k = localStorage.key(i);
+        if (typeof k === 'string' && k.indexOf(DONOR_PREFIX) === 0 && k.length > DONOR_PREFIX.length) {
+          keys.push(k);
+        }
+      }
+    } catch (e) { keys = []; }
+
+    keys.sort(function (a, b) {
+      var na = parseInt(a.slice(DONOR_PREFIX.length), 10);
+      var nb = parseInt(b.slice(DONOR_PREFIX.length), 10);
+      var aNum = !isNaN(na), bNum = !isNaN(nb);
+      if (aNum && bNum && na !== nb) return na - nb;
+      if (aNum !== bNum) return aNum ? -1 : 1;
+      return a < b ? -1 : (a > b ? 1 : 0);
+    });
+
+    var list = [];
+    keys.forEach(function (key) {
+      var raw = null;
+      try { raw = localStorage.getItem(key); } catch (e) { return; }
+      if (raw == null) return;
+      var item = null;
+      try { item = JSON.parse(raw); } catch (e) { item = null; }
+      var norm = normalizeDonor(item);
+      if (norm) list.push(norm);
+    });
+    return list;
+  }
+
+  function makeEl(tag, className, text) {
+    var el = document.createElement(tag);
+    if (className) el.className = className;
+    if (text != null) el.textContent = text;
+    return el;
+  }
+
+  function renderDonorList(donors) {
+    if (!donorGridEl || !donorEmptyEl || !donorSummaryEl || !donorCountEl) return;
+
+    while (donorGridEl.firstChild) donorGridEl.removeChild(donorGridEl.firstChild);
+
+    if (donors.length === 0) {
+      donorEmptyEl.hidden = false;
+      donorSummaryEl.hidden = true;
+      donorGridEl.hidden = true;
+      return;
+    }
+
+    donorEmptyEl.hidden = true;
+    donorSummaryEl.hidden = false;
+    donorGridEl.hidden = false;
+    donorCountEl.textContent = String(donors.length);
+
+    donors.forEach(function (d) {
+      var li = makeEl('li', 'donor-card');
+
+      var top = makeEl('div', 'donor-top');
+      top.appendChild(makeEl('span', 'donor-name', d.name));
+      if (d.label) top.appendChild(makeEl('span', 'donor-tag', d.label));
+      li.appendChild(top);
+
+      if (d.date) li.appendChild(makeEl('p', 'donor-date', d.date));
+      if (d.note) li.appendChild(makeEl('p', 'donor-note', '“' + d.note + '”'));
+
+      donorGridEl.appendChild(li);
+    });
+  }
+
+  /* localStorage에 후원자 값이 없으면 공개 배포용 donors.json을 읽어 본다.
+     값이 [] 이거나 읽지 못하면(오프라인 등) 빈 상태를 그대로 둔다. */
+  function loadDonors() {
+    var local = readDonors();
+    if (local.length > 0) { renderDonorList(local); return; }
+    renderDonorList([]);
+    if (typeof fetch !== 'function') return;
+    try {
+      fetch('donors.json', { cache: 'no-store' })
+        .then(function (res) { return res.ok ? res.json() : null; })
+        .then(function (data) {
+          if (!Array.isArray(data)) return;
+          var list = [];
+          data.forEach(function (item) {
+            var norm = normalizeDonor(item);
+            if (norm) list.push(norm);
+          });
+          renderDonorList(list);
+        })
+        .catch(function () { /* 읽지 못하면 빈 상태 유지 */ });
+    } catch (e) { /* 빈 상태 유지 */ }
+  }
+  loadDonors();
+
+  /* ── 읽기 진행 막대 ── */
+  var progressBar = document.getElementById('progressBar');
+  function updateProgress() {
+    if (!progressBar) return;
+    var max = docEl.scrollHeight - window.innerHeight;
+    var p = max > 0 ? Math.min(1, Math.max(0, window.scrollY / max)) : 0;
+    progressBar.style.transform = 'scaleX(' + p.toFixed(4) + ')';
+  }
+  window.addEventListener('scroll', updateProgress, { passive: true });
+  window.addEventListener('resize', updateProgress);
+  updateProgress();
+
+  /* ── 스크롤 등장 ── */
+  var reveals = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
+  var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (!('IntersectionObserver' in window) || reduceMotion) {
+    reveals.forEach(function (el) { el.classList.add('in'); });
+  } else {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { rootMargin: '0px 0px -6% 0px', threshold: 0.06 });
+    reveals.forEach(function (el) { io.observe(el); });
+  }
+})();
+</script>
+</body>
+</html>
