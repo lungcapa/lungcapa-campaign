@@ -496,6 +496,67 @@ a { color: inherit; }
   color: var(--forest);
 }
 
+/* 후원 방식 안내 (일시후원 · 정기후원) */
+.ways {
+  margin: 0 0 18px;
+  padding: 15px 12px 12px;
+  border-radius: 22px;
+  background: var(--mint-50);
+  border: 1.5px solid var(--mint-200);
+}
+.ways-title {
+  margin: 0 0 11px;
+  text-align: center;
+  font-family: Jua, Pretendard, sans-serif;
+  font-size: 14.5px;
+  font-weight: 400;
+  line-height: 1.4;
+  letter-spacing: 0.01em;
+  color: var(--forest);
+}
+.ways-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 9px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.way {
+  min-width: 0;
+  padding: 13px 9px 12px;
+  text-align: center;
+  background: linear-gradient(180deg, #F4FAF6 0%, var(--white) 72%);
+  border: 1.5px solid var(--mint-200);
+  border-radius: 17px;
+  box-shadow: 0 10px 20px -16px rgba(46, 90, 64, .48);
+}
+.way-name {
+  display: block;
+  margin: 0 0 4px;
+  font-family: Hahmlet, "Nanum Myeongjo", serif;
+  font-weight: 800;
+  font-size: 17px;
+  line-height: 1.35;
+  letter-spacing: -0.02em;
+  color: var(--forest-deep);
+}
+.way-desc {
+  display: block;
+  font-size: 13px;
+  line-height: 1.55;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  color: var(--ink-soft);
+}
+.ways-note {
+  margin: 11px 0 0;
+  text-align: center;
+  font-size: 12.5px;
+  line-height: 1.6;
+  color: var(--ink-soft);
+}
+
 /* 계좌 상자 */
 .account {
   display: block;
@@ -1158,6 +1219,21 @@ a { color: inherit; }
         <p class="cta-kicker">새해 후원 요청</p>
         <h2 id="cta-title">함께 세워 주세요,<br>사단법인 한국폐암환우협회</h2>
         <p class="cta-lead">올해의 후원 한 번이 ‘사단법인 한국폐암환우협회’를 세우는 가장 큰 힘이 됩니다.</p>
+
+        <section class="ways reveal" aria-labelledby="waysTitle">
+          <h3 class="ways-title" id="waysTitle">후원 방식 안내</h3>
+          <ul class="ways-grid">
+            <li class="way">
+              <strong class="way-name">일시후원</strong>
+              <span class="way-desc">원하실 때 한 번, 자유로운 금액으로</span>
+            </li>
+            <li class="way">
+              <strong class="way-name">정기후원</strong>
+              <span class="way-desc">매달 같은 날, 자동이체로 꾸준히</span>
+            </li>
+          </ul>
+          <p class="ways-note">두 가지 방법 모두 아래 계좌로 참여하실 수 있어요.</p>
+        </section>
 
         <div class="account" id="accountBox" role="button" tabindex="0"
              aria-label="후원 계좌 KEB하나은행 447-910068-73205, 예금주 한국폐암환우협회. 누르면 계좌가 복사됩니다.">
