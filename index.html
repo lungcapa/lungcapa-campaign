@@ -268,6 +268,28 @@ a { color: inherit; }
 }
 .narr .soft { color: var(--ink-soft); }
 
+/* 4장 · 사단법인이 필요한 이유 (A안 문구 강조 상자) */
+.need-box {
+  margin: 2px 0 18px;
+  padding: 18px 17px 17px;
+  background: linear-gradient(180deg, var(--mint-50) 0%, #FFFFFF 100%);
+  border: 1.5px solid var(--mint-200);
+  border-radius: 20px;
+  box-shadow: 0 10px 22px -18px rgba(46, 90, 64, .45);
+}
+.narr .need-box p {
+  margin: 0 0 14px;
+  font-size: 16.5px;
+  line-height: 1.85;
+  color: var(--ink);
+}
+.narr .need-box p:last-child { margin-bottom: 0; }
+.narr .need-box .need-final {
+  padding-top: 13px;
+  border-top: 1px dashed var(--mint-200);
+  color: var(--forest-deep);
+}
+
 /* 장 사이 잎가지 구분선 */
 .divider {
   display: flex;
@@ -1022,6 +1044,11 @@ a { color: inherit; }
         <h2 id="ch4-title">사단법인 설립의<br>구체적인 7가지 장점</h2>
       </div>
       <div class="narr reveal">
+        <div class="need-box">
+          <p>지금 정부와 지자체에는 환우를 위한 다양한 지원사업이 마련되어 있습니다.<br>하지만 우리는 아직 '임의 환우회'라 사단법인 자격이 없어, 이 지원사업들에 참여할 기회조차 얻지 못하고 있습니다.</p>
+          <p>폐암은 수많은 환우와 가족이 마주하는 병입니다.<br>정작 법인 자격이 없다는 이유만으로 마땅히 누려야 할 지원과 혜택을 너무 많이 놓치고 있습니다.</p>
+          <p class="need-final">환우의 정당한 권리를 되찾기 위해, <span class="hl">사단법인 설립은 선택이 아닌 필수입니다.</span></p>
+        </div>
         <p>이 모든 일을 꾸준히, 투명하게, 오래 해 나가려면 탄탄한 울타리가 필요합니다. 그 울타리가 바로 <span class="hl">사단법인</span>입니다.</p>
         <p class="soft">사단법인이 세워지면 달라지는 일곱 가지를 정리했습니다.</p>
       </div>
